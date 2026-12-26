@@ -1,4 +1,5 @@
 Day 2
+
 Today I revised the following concepts: variables, built-in functions, data types
 
 The built-in functions that were more explored:
