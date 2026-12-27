@@ -1,12 +1,12 @@
-'''#1
+#1
 concatenated = 'Thirty' + ' ' +  'Days' + ' ' + 'Of' + ' ' + 'Python'
 print(concatenated)
 #2
 concatenated = 'Coding' + ' ' +  'For' + ' ' + 'All'
 print(concatenated)
-#3'''
+#3
 company = "Coding For All"
-'''#4 
+#4 
 print(company)
 #5
 print(len(company))
@@ -91,7 +91,7 @@ print(string)
 #34
 string = 'Name\t\tAge\tCountry\tCity\nAsabeneh\t250\tFinland\tHelsinki'
 print(string)
-#35'''
+#35
 radius = 10
 area = 3.14 * radius ** 2
 print(f"The area of a circle with radius {radius} is {area:.0f} meters square.")
