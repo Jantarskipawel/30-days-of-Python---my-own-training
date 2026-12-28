@@ -1,5 +1,5 @@
 #Exercises: Level 1
-'''#1
+#1
 empty_list = []
 #2
 more_than_five = [1,2,3,4,5,6]
@@ -49,7 +49,7 @@ it_companies = sorted(it_companies)
 print(it_companies)
 #17
 it_companies = it_companies[::-1]
-print(it_companies)'''
+print(it_companies)
 #18
 it_companies = ['Facebook', 'Google', 'Microsoft', 'Apple', 'IBM', 'Oracle', 'Amazon']
 it_companies = it_companies[:3]
